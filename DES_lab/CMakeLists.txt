@@ -9,10 +9,14 @@ add_library(crypto
     src/padding.cpp
     src/feistel.cpp 
     src/des.cpp
+    src/triple_des.cpp
     src/deal.cpp
+    src/context.cpp
 )
 target_include_directories(crypto PUBLIC include)
 target_link_libraries(crypto PUBLIC Threads::Threads)
+add_executable(DES_lab src/main.cpp)
+target_link_libraries(DES_lab PRIVATE crypto)
 option(BUILD_TESTS "Build Google Test executable" ON)
 if(BUILD_TESTS)
     find_package(GTest 1.15 QUIET)
@@ -27,7 +31,10 @@ if(BUILD_TESTS)
         test/bits_test.cpp
         test/padding_test.cpp
         test/des_test.cpp
+        test/triple_des_test.cpp
         test/deal_test.cpp
+        test/modes_test.cpp
+        test/files_test.cpp
     )
     target_link_libraries(DES_tests PRIVATE crypto GTest::gtest_main)
 endif()

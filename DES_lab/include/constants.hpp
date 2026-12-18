@@ -73,6 +73,8 @@ namespace constants {
 inline constexpr size_t DES_BLOCK_SIZE = 8;
 inline constexpr size_t DES_MASTER_KEY_SIZE = 8;
 inline constexpr size_t DES_ROUNDS_COUNT = 16;
+inline constexpr size_t TRIPLE_DES_KEY_128 = 16;
+inline constexpr size_t TRIPLE_DES_KEY_192 = 24;
 inline constexpr size_t DEAL_BLOCK_SIZE = 16;
 inline constexpr size_t DEAL_KEY_128 = 16;
 inline constexpr size_t DEAL_KEY_192 = 24;
@@ -80,4 +82,6 @@ inline constexpr size_t DEAL_KEY_256 = 32;
 inline constexpr size_t DEAL_ROUNDS_COUNT = 6;
 inline constexpr size_t DEAL_ROUNDS_COUNT_256 = 8;
 inline constexpr size_t BUFFER_SIZE = 64 * 1024;
+inline constexpr size_t PARALLEL_THRESHOLD = 32;
+inline constexpr unsigned MAX_WORKERS = 8;
 } // namespace constants
