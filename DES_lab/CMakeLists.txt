@@ -6,6 +6,7 @@ set(CMAKE_CXX_EXTENSIONS OFF)
 find_package(Threads REQUIRED)
 add_library(crypto 
     src/bit_utils.cpp
+    src/padding.cpp
     src/feistel.cpp 
     src/des.cpp
 )
@@ -23,6 +24,7 @@ if(BUILD_TESTS)
     endif()
     add_executable(DES_tests
         test/bits_test.cpp
+        test/padding_test.cpp
         test/des_test.cpp
     )
     target_link_libraries(DES_tests PRIVATE crypto GTest::gtest_main)
