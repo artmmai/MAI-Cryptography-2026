@@ -63,6 +63,8 @@ inline constexpr int S[8][64] = {
 
 
 inline constexpr int SHIFTS[] = {1, 1, 2, 2, 2, 2, 2, 2, 1, 2, 2, 2, 2, 2, 2, 1};
+
+inline const Bytes DEAL_FIXED_KEY = {0x01, 0x23, 0x45, 0x67, 0x89, 0xab, 0xcd, 0xef};
 } // namespace tables
 
 
@@ -71,5 +73,11 @@ namespace constants {
 inline constexpr size_t DES_BLOCK_SIZE = 8;
 inline constexpr size_t DES_MASTER_KEY_SIZE = 8;
 inline constexpr size_t DES_ROUNDS_COUNT = 16;
-
+inline constexpr size_t DEAL_BLOCK_SIZE = 16;
+inline constexpr size_t DEAL_KEY_128 = 16;
+inline constexpr size_t DEAL_KEY_192 = 24;
+inline constexpr size_t DEAL_KEY_256 = 32;
+inline constexpr size_t DEAL_ROUNDS_COUNT = 6;
+inline constexpr size_t DEAL_ROUNDS_COUNT_256 = 8;
+inline constexpr size_t BUFFER_SIZE = 64 * 1024;
 } // namespace constants

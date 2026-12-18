@@ -9,6 +9,7 @@ add_library(crypto
     src/padding.cpp
     src/feistel.cpp 
     src/des.cpp
+    src/deal.cpp
 )
 target_include_directories(crypto PUBLIC include)
 target_link_libraries(crypto PUBLIC Threads::Threads)
@@ -26,6 +27,7 @@ if(BUILD_TESTS)
         test/bits_test.cpp
         test/padding_test.cpp
         test/des_test.cpp
+        test/deal_test.cpp
     )
     target_link_libraries(DES_tests PRIVATE crypto GTest::gtest_main)
 endif()
